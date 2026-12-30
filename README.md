@@ -13,6 +13,7 @@ Or tap first:
 
 ```sh
 brew tap minchenlee/tap
+brew trust minchenlee/tap
 brew install --cask c9watch
 brew install --cask rmdv
 ```
