@@ -2,9 +2,9 @@
 cask "rmdv" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.14.1"
-  sha256 arm:   "59e3e7bb2c40afed20fd11f0a2b399fb71253ceedcc0dcab3de79226de080eea",
-         intel: "ac4746427d2cc65461d495716856cb3dd73f85df8b9da6e8b78a1deb9e67127d"
+  version "0.15.0"
+  sha256 arm:   "96dd41c371ce78dd91a61df27cd2f779b29ee4172eaf62c096d63002df60d72d",
+         intel: "87ce84218e0aad18a9ba1b2b1fa629b65fa19279603eb1cf90fde136de037ec2"
 
   url "https://github.com/minchenlee/rmdv/releases/download/v#{version}/rmdv_v#{version}_#{arch}.dmg"
   name "rmdv"
